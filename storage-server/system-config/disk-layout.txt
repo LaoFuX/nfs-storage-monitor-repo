@@ -1,0 +1,11 @@
+﻿318storage-server
+NAME         SIZE TYPE FSTYPE      MOUNTPOINTS
+sda           10G disk             
+├─sda1         1G part xfs         /boot
+└─sda2         9G part LVM2_member 
+  ├─rl-root    8G lvm  xfs         /
+  └─rl-swap    1G lvm  swap        [SWAP]
+sdb           10G disk             
+sdc           10G disk             
+sdd           10G disk             
+sr0         12.4G rom  iso9660     /media/dvd

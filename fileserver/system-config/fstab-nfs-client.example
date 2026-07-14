@@ -1,0 +1,1 @@
+﻿172.23.18.10:/share /mnt/share nfs vers=4.2,defaults,_netdev,nofail,x-systemd.automount 0 0

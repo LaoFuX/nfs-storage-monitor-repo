@@ -1,0 +1,31 @@
+# Runtime logs and reports
+logs/
+report/
+*.log
+*.out
+
+# Runtime status files
+storage-status.env
+*.env
+
+# Real configuration files
+config.conf
+storage.conf
+!*.example
+
+# Demo or generated data
+*.bin
+*.img
+web/index.html
+
+# Backups and temporary files
+backup/
+*.bak
+*.tmp
+*.swp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

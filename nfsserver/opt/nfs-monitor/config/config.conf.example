@@ -1,0 +1,14 @@
+﻿# NFS Monitor alarm configuration for NFS Server storage automation
+# Generated from File Server alarm settings; only alarm-related keys are kept.
+
+PROJECT_ROOT="/opt/nfs-monitor"
+LOG_DIR="/opt/nfs-monitor/logs"
+ADMIN="root"
+ALARM_TO="root"
+MAIL_ENABLED="false"
+MAIL_CMD="mailx"
+MAIL_SUBJECT_PREFIX="[NFS-MONITOR]"
+WECHAT_ENABLED="true"
+WECHAT_WEBHOOK_URL="https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=your-key-here"
+WECHAT_KEYWORD="NFS-MONITOR"
+WECHAT_CURL_TIMEOUT="10"

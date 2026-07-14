@@ -1,0 +1,7 @@
+﻿# BEGIN NFS Monitor managed cron
+*/5 * * * * /opt/nfs-monitor/scripts/check_nfs_mount.sh >> /opt/nfs-monitor/logs/cron.log 2>&1
+* * * * * /opt/nfs-monitor/scripts/generate_dashboard.sh >> /opt/nfs-monitor/logs/cron.log 2>&1
+0 * * * * /opt/nfs-monitor/scripts/check_disk_usage.sh >> /opt/nfs-monitor/logs/cron.log 2>&1
+10 * * * * /opt/nfs-monitor/scripts/check_user_usage.sh >> /opt/nfs-monitor/logs/cron.log 2>&1
+0 2 * * * /opt/nfs-monitor/scripts/generate_top10_report.sh >> /opt/nfs-monitor/logs/cron.log 2>&1
+# END NFS Monitor managed cron

@@ -1,0 +1,35 @@
+﻿# NFS Monitor stage 3 storage configuration
+
+PROJECT_ROOT="/opt/nfs-monitor"
+STORAGE_LOG_FILE="/opt/nfs-monitor/logs/storage.log"
+
+# Hosts
+STORAGE_SERVER_IP="172.23.18.30"
+NFS_SERVER_IP="172.23.18.10"
+FILE_SERVER_IP="172.23.18.20"
+
+# iSCSI
+ISCSI_TARGET_IQN="iqn.2026-07.local.nfs-monitor:share"
+ISCSI_INITIATOR_IQN="iqn.2026-07.local.nfs-monitor:318nfs-server"
+ISCSI_PORTAL="172.23.18.30:3260"
+ISCSI_BACKSTORE_DEVICE="/dev/sdb"
+ISCSI_BACKSTORE_NAME="nfs_share_lun01"
+ISCSI_LUN_ID="0"
+ISCSI_EXPAND_LUN_IDS="1 2"
+ISCSI_EXPAND_BACKSTORE_DEVICES="/dev/sdc /dev/sdd"
+ISCSI_EXPAND_BACKSTORE_NAMES="nfs_share_lun02 nfs_share_lun03"
+
+# LVM and filesystem
+VG_NAME="vg_nfs_share"
+LV_NAME="lv_share"
+LVM_INITIAL_SIZE="6G"
+LVM_EXTEND_SIZE="1G"
+LVM_AUTOEXTEND_THRESHOLD_PERCENT="80"
+SHARE_MOUNT="/share"
+SHARE_STAGE_MOUNT="/mnt/share-lvm-new"
+SHARE_OLD_PREFIX="/share.pre-lvm"
+STORAGE_STATUS_FILE="/share/.nfs-monitor/storage-status.env"
+FSTAB_MARKER_NAME="NFS Monitor stage3 share LVM"
+
+# NFS
+NFS_SERVICE="nfs-server"

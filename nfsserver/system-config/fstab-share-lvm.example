@@ -1,0 +1,1 @@
+﻿/dev/vg_nfs_share/lv_share /share xfs defaults,_netdev,nofail,x-systemd.requires=iscsi.service,x-systemd.after=iscsi.service 0 0

@@ -1,0 +1,18 @@
+﻿318nfs-server
+tcp: [1] 172.23.18.30:3260,1 iqn.2026-07.local.nfs-monitor:share (non-flash)
+TARGET SOURCE                            FSTYPE OPTIONS
+/share /dev/mapper/vg_nfs_share-lv_share xfs    rw,relatime,seclabel,attr2,inode64,logbufs=8,logbsize=32k,noquota
+文件系统                          类型  容量  已用  可用 已用% 挂载点
+/dev/mapper/vg_nfs_share-lv_share xfs    11G  211M   11G    2% /share
+  PV         VG           Fmt  Attr PSize   PFree
+  /dev/sda2  rl           lvm2 a--   <9.00g    0 
+  /dev/sdb   vg_nfs_share lvm2 a--  <10.00g    0 
+  /dev/sdd   vg_nfs_share lvm2 a--  <10.00g 8.99g
+  VG           #PV #LV #SN Attr   VSize  VFree
+  rl             1   2   0 wz--n- <9.00g    0 
+  vg_nfs_share   2   1   0 wz--n- 19.99g 8.99g
+  LV       VG           Attr       LSize  Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  root     rl           -wi-ao---- <8.00g                                                    
+  swap     rl           -wi-ao----  1.00g                                                    
+  lv_share vg_nfs_share -wi-ao---- 11.00g                                                    
+/share        	172.23.18.20(sync,wdelay,hide,no_subtree_check,sec=sys,rw,secure,root_squash,no_all_squash)

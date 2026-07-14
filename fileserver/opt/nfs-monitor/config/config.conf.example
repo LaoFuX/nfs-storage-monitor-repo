@@ -1,0 +1,42 @@
+﻿# NFS Monitor global configuration
+# All scripts run on the File Server.
+
+PROJECT_ROOT="/opt/nfs-monitor"
+
+# NFS target
+NFS_SERVER="172.23.18.10"
+NFS_EXPORT="/share"
+NFS_SOURCE="172.23.18.10:/share"
+MOUNT_POINT="/mnt/share"
+USER_HOME_BASE="/mnt/share/home"
+
+# Thresholds
+# User limit is measured in MB to avoid unit parsing ambiguity.
+USER_LIMIT_MB="1024"
+DISK_LIMIT_PERCENT="80"
+
+# Runtime paths
+LOG_DIR="/opt/nfs-monitor/logs"
+REPORT_DIR="/opt/nfs-monitor/report"
+TOP10_REPORT_DIR="/opt/nfs-monitor/report/top10"
+
+# Alarm settings
+ADMIN="root"
+ALARM_TO="root"
+MAIL_ENABLED="false"
+MAIL_CMD="mailx"
+MAIL_SUBJECT_PREFIX="[NFS-MONITOR]"
+
+# Display settings
+COLOR_OUTPUT="true"
+
+# WeCom alarm settings
+WECHAT_ENABLED="true"
+WECHAT_WEBHOOK_URL="https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=your-key-here"
+WECHAT_KEYWORD="NFS-MONITOR"
+WECHAT_CURL_TIMEOUT="10"
+
+# Web dashboard settings
+WEB_DIR="/opt/nfs-monitor/web"
+WEB_PORT="8080"
+STORAGE_STATUS_FILE="/mnt/share/.nfs-monitor/storage-status.env"

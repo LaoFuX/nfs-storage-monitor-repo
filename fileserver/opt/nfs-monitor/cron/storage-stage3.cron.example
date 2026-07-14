@@ -1,0 +1,5 @@
+# NFS Monitor stage 3 storage cron
+# Run on NFS Server only.
+
+* * * * * /opt/nfs-monitor/storage/check_storage_status.sh >> /opt/nfs-monitor/logs/storage-cron.log 2>&1
+*/5 * * * * /opt/nfs-monitor/storage/auto_extend_share_lvm.sh >> /opt/nfs-monitor/logs/storage-cron.log 2>&1
